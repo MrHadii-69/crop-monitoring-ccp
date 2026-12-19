@@ -1,0 +1,33 @@
+serial: 64 tiles in 1.76s (0.027s/tile)
+{"tiles": 64, "ranks": 1, "procs_per_rank": 2, "seconds": 1.611, "retries": 19}
+max abs error = 0.00e+00; summaries equal = True; RESULT: PASS
+[simulated crash after 20 tiles]
+{"tiles": 64, "ranks": 1, "procs_per_rank": 2, "seconds": 1.16, "retries": 0}
+max abs error = 0.00e+00; summaries equal = True; RESULT: PASS
+{"tiles": 64, "ranks": 3, "procs_per_rank": 2, "seconds": 4.246, "retries": 0}
+max abs error = 0.00e+00; summaries equal = True; RESULT: PASS
+('strong', 1, 64, 2.094)
+('strong', 2, 64, 1.493)
+('strong', 4, 64, 1.612)
+('weak', 1, 64, 2.423)
+('weak', 2, 128, 3.567)
+('weak', 4, 256, 6.089)
+fitted t_tile = 26.03 ms
+
+model vs measured (strong scaling):
+  strong P=1   N=64    measured=   2.09s predicted=   2.34s err= 11.9%
+  strong P=2   N=64    measured=   1.49s predicted=   1.39s err=  7.2%
+  strong P=4   N=64    measured=   1.61s predicted=   0.91s err= 43.7%
+  weak   P=1   N=64    measured=   2.42s predicted=   2.34s err=  3.3%
+  weak   P=2   N=128   measured=   3.57s predicted=   2.47s err= 30.7%
+  weak   P=4   N=256   measured=   6.09s predicted=   2.73s err= 55.2%
+
+Full season: 45768 tile-jobs
+  P=   16 cores:     0.05 h   cost=     0.04
+  P=   64 cores:     0.03 h   cost=     0.10
+  P=  256 cores:     0.03 h   cost=     0.35
+  P= 1024 cores:     0.03 h   cost=     1.33
+both replicas up:
+requests=800 errors=0 throughput=48 req/s p50=143.9ms p95=287.6ms replicas={'8002': 400, '8001': 400}
+replica 8001 killed:
+requests=800 errors=0 throughput=46 req/s p50=139.0ms p95=283.1ms replicas={'8002': 800}

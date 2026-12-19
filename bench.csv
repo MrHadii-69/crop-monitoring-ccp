@@ -1,0 +1,7 @@
+kind,procs,tiles,seconds
+strong,1,64,2.094
+strong,2,64,1.493
+strong,4,64,1.612
+weak,1,64,2.423
+weak,2,128,3.567
+weak,4,256,6.089

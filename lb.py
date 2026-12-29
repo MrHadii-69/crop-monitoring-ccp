@@ -8,7 +8,7 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         with lock:
             start = counter[0]; counter[0] += 1
-        for i in range(len(BACKENDS)):
+               for i in range(2 * len(BACKENDS)):
             p = BACKENDS[(start + i) % len(BACKENDS)]
             try:
                 with urllib.request.urlopen(f"http://127.0.0.1:{p}{self.path}", timeout=2) as r:

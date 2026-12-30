@@ -2,7 +2,7 @@
 
 | # | Name | Roll no. | Primary ownership |
 |---|------|----------|-------------------|
-| 1 | Abdul Hadi | 2023-uam-4648 | Easy work: report writing and integration, ethics and sustainability section, README and docs upkeep, presentation slides, Git housekeeping, collating CONTRIBUTIONS.md |
+| 1 | Abdul Hadi | 2023-uam-4648 | Report writing and integration, ethics and sustainability section, README and docs upkeep, presentation slides, Git housekeeping, collating CONTRIBUTIONS.md |
 | 2 | Owais Jamal | 2023-uam-4646 | GPU stage (CUDA / CuPy for NDVI and cloud masking) and its tests in verify.py |
 | 3 | Saif ur Rehman | 2023-uam-4613 | Performance: cluster benchmarks (bench.py), perfmodel.py calibration (T_SETUP, T_COMM), performance section of the report |
 | 4 | Muhammad Shahbaz | 2023-uam-4640 | Cluster runs of the MPI pipeline (parallel.py with mpirun), retry and checkpoint evidence on real nodes, failover test |

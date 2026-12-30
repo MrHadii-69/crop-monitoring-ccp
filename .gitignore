@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+checkpoints/
+out/
+*.npy
+*.log
+run_output.txt
+.env

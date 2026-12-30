@@ -14,6 +14,4 @@ class H(BaseHTTPRequestHandler):
         self.send_header("X-Replica", str(PORT)); self.send_header("Content-Length", str(len(b)))
         self.end_headers(); self.wfile.write(b)
     def log_message(self, *a): pass
-class S(ThreadingHTTPServer):
-    request_queue_size = 128
-S(("127.0.0.1", PORT), H).serve_forever()
+ThreadingHTTPServer(("127.0.0.1", PORT), H).serve_forever()
